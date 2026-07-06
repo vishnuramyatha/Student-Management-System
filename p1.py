@@ -40,7 +40,7 @@ def search_student():
        print("\n student details")
        print("-------------------")
        print("roll no:",roll)
-       print("name:",s["NAme"])
+       print("name:",s["Name"])
        print("total:",s["total"])
        print("avserage:",round(s["average"],2))
        print("grade:",s[grade])
@@ -55,7 +55,7 @@ def display_students():
     for roll,s in students,items():
          print("roll number:",roll)
          print("roll no:",roll)
-         print("name:",s["NAme"])
+         print("name:",s["Name"])
          print("total:",s["total"])
          print("avserage:",round(s["average"],2))
          print("grade:",s[grade])
@@ -68,11 +68,11 @@ while True:
     print("4.exit")
     choice=input("enter your choice:")
     if choice=="1":
-        add_student()
+        add_students()
     elif choice=="2":
         search_student()
     elif choice=="3":
-        display_student()
+        display_students()
     elif choice=="4":
         print("Thank you")
         break
